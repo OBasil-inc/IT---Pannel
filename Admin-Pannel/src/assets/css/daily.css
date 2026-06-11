@@ -1,0 +1,142 @@
+/* =========================
+   DAILY TITLE
+========================= */
+
+.daily-title {
+
+margin-bottom: 20px;
+
+font-weight: 600;
+
+}
+
+/* =========================
+   GRID LAYOUT
+========================= */
+
+.daily-grid {
+
+display: grid;
+
+grid-template-columns: 1fr 1fr;
+
+gap: 25px;
+
+}
+
+/* =========================
+   CARD
+========================= */
+
+.daily-card {
+
+background: white;
+
+padding: 25px;
+
+border-radius: 14px;
+
+box-shadow:
+0 6px 18px rgba(0,0,0,0.08);
+
+}
+
+/* =========================
+   BLOCK
+========================= */
+
+.daily-block {
+
+display: flex;
+
+flex-direction: column;
+
+margin-bottom: 20px;
+
+}
+
+/* LABEL */
+
+.daily-block label {
+
+font-weight: 600;
+
+margin-bottom: 6px;
+
+}
+
+/* INPUT TEXT */
+
+.daily-block input[type="text"] {
+
+padding: 12px;
+
+border-radius: 8px;
+
+border: 1px solid #ccc;
+
+margin-bottom: 10px;
+
+}
+
+/* BUTTON FOTO */
+
+.daily-block button {
+
+width: fit-content;
+
+}
+
+/* SAVE BUTTON */
+
+.daily-save {
+
+margin-top: 15px;
+
+width: 160px;
+
+}
+
+/* =========================
+   PREVIEW
+========================= */
+
+.daily-preview {
+
+margin-bottom: 20px;
+
+}
+
+/* IMAGE */
+
+.daily-preview img {
+
+width: 200px;
+
+border-radius: 10px;
+
+border: 1px solid #ddd;
+
+margin-top: 8px;
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+.daily-grid {
+
+grid-template-columns: 1fr;
+
+}
+
+.daily-save {
+
+width: 100%;
+
+}
+
+}

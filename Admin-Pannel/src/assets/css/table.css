@@ -1,0 +1,72 @@
+/* TABLE STYLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+/* HEADER */
+th {
+    background: #2c3e50;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+/* CELL */
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    color: #333;
+}
+
+/* HOVER ROW */
+tr:hover {
+    background: #f4f6f9;
+    transition: 0.2s;
+}
+
+/* STRIPED EFFECT */
+tr:nth-child(even) {
+    background: #fafafa;
+}
+
+/* BUTTON */
+button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    background: #1abc9c;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #16a085;
+}
+
+/* RESPONSIVE TABLE */
+.table-container {
+    overflow-x: auto;
+}
+
+#searchInput {
+    width: 98%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+#searchInput:focus {
+    border-color: #1abc9c;
+    box-shadow: 0 0 5px rgba(26,188,156,0.5);
+}

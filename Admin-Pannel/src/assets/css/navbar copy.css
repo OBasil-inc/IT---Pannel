@@ -1,0 +1,74 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* LAYOUT */
+.layout {
+    display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 250px;
+    height: 100vh;
+
+    background: #2f3640;
+    color: white;
+
+    padding: 0; /* ❗ penting: hilangkan padding */
+}
+
+/* JUDUL */
+.sidebar h2 {
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+/* MENU */
+.sidebar a {
+    display: block;
+    width: 100%;
+
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+
+    border-radius: 0; /* ❗ biar full */
+    transition: 0.2s;
+}
+
+/* HOVER */
+.sidebar a:hover {
+    background: #40739e;
+}
+
+/* ACTIVE */
+.sidebar a.active {
+    background: #f4f6f9;
+    border-left: 4px solid #00a8ff;
+
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    color: black;
+}
+
+/* LOGOUT */
+.sidebar .logout {
+    margin-top: auto;
+    background: #e74c3c;
+}
+
+/* CONTENT */
+.content {
+    margin-left: 250px; /* ❗ biar gak ketimpa sidebar */
+    padding: 30px;
+    background: #f4f6f9;
+    min-height: 100vh;
+}

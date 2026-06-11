@@ -1,0 +1,328 @@
+/* ================= SIDEBAR ================= */
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 270px;
+  height: 100vh;
+
+  padding: 22px 18px;
+
+  background: linear-gradient(180deg, #0f172a 0%, #0b1220 100%);
+
+  border-right: 1px solid rgba(255,255,255,.06);
+
+  display: flex;
+  flex-direction: column;
+
+  z-index: 999;
+
+  backdrop-filter: blur(12px);
+}
+
+/* ================= BRAND ================= */
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  margin-bottom: 34px;
+
+  padding: 0 8px;
+}
+
+.brand-logo {
+  width: 52px;
+  height: 52px;
+
+  border-radius: 18px;
+
+  background: linear-gradient(135deg, #00d084, #3b82f6);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 24px;
+  color: #fff;
+
+  box-shadow: 0 10px 25px rgba(59,130,246,.25);
+}
+
+.brand-text h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.brand-text p {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+
+/* ================= MENU ================= */
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.sidebar-menu a {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 14px 16px;
+
+  border-radius: 16px;
+
+  text-decoration: none;
+
+  color: #94a3b8;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  transition: .25s;
+}
+
+.sidebar-menu a i {
+  font-size: 20px;
+}
+
+/* HOVER */
+.sidebar-menu a:hover {
+  background: rgba(255,255,255,.04);
+  color: #fff;
+  transform: translateX(4px);
+}
+
+/* ACTIVE */
+.sidebar-menu a.active {
+  background: linear-gradient(90deg, rgba(59,130,246,.18), rgba(0,208,132,.12));
+  color: #fff;
+  border: 1px solid rgba(59,130,246,.18);
+  box-shadow: 0 10px 30px rgba(59,130,246,.10);
+}
+
+.sidebar-menu a.active::before {
+  content: "";
+
+  position: absolute;
+
+  left: -18px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  width: 4px;
+  height: 26px;
+
+  border-radius: 999px;
+
+  background: linear-gradient(180deg, #3b82f6, #00d084);
+}
+
+/* ================= LOGOUT ================= */
+
+.logout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  margin-top: 18px;
+
+  padding: 15px;
+
+  border-radius: 18px;
+
+  text-decoration: none;
+
+  color: #f87171;
+
+  background: rgba(239,68,68,.08);
+
+  border: 1px solid rgba(239,68,68,.15);
+
+  transition: .25s;
+}
+
+.logout:hover {
+  background: rgba(239,68,68,.16);
+  transform: translateY(-2px);
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 88px;
+    padding: 18px 10px;
+  }
+
+  .brand-text,
+  .sidebar-menu a span,
+  .logout span {
+    display: none;
+  }
+
+  .sidebar-brand {
+    justify-content: center;
+  }
+
+  .sidebar-menu a {
+    justify-content: center;
+    padding: 16px;
+  }
+
+  .logout {
+    justify-content: center;
+  }
+}
+
+/* ================= BOTTOM NAV (HP only) ================= */
+.bottom-nav {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    display: none;
+  }
+
+  .bottom-nav {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #0f172a;
+    border-top: 1px solid rgba(255,255,255,.06);
+    z-index: 999;
+    padding: 8px 0;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .bottom-nav a,
+  .bottom-nav button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    color: #64748b;
+    text-decoration: none;
+    font-size: 10px;
+    padding: 4px 8px;
+    border-radius: 8px;
+    transition: .2s;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+
+  .bottom-nav a.active {
+    color: #00d084;
+  }
+
+  .bottom-nav a i,
+  .bottom-nav button i {
+    font-size: 20px;
+  }
+
+  .bottom-nav button {
+    color: #ef4444;
+  }
+
+  /* Beri ruang di bawah agar tidak tertutup bottom nav */
+  .main {
+    padding-bottom: 80px !important;
+  }
+
+    .bottom-nav a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    color: #64748b;
+    text-decoration: none;
+    font-size: 10px;
+    padding: 6px 10px;
+    border-radius: 10px;
+    transition: .2s;
+    background: none;
+    border: none;
+    cursor: pointer;
+    position: relative;
+  }
+
+  /* ACTIVE STATE */
+  .bottom-nav a.active {
+    color: #00d084;
+    background: rgba(0, 208, 132, 0.1);
+  }
+
+  /* Garis atas saat active */
+  .bottom-nav a.active::before {
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 24px;
+    height: 3px;
+    background: #00d084;
+    border-radius: 999px;
+  }
+
+  /* Icon active lebih besar */
+  .bottom-nav a.active i {
+    font-size: 22px;
+    color: #00d084;
+  }
+
+  /* Label active */
+  .bottom-nav a.active span {
+    color: #00d084;
+    font-weight: 600;
+  }
+
+  /* Icon normal */
+  .bottom-nav a i {
+    font-size: 20px;
+    transition: .2s;
+  }
+
+  /* Logout button */
+  .bottom-nav button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    color: #ef4444;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 10px;
+    padding: 6px 10px;
+    border-radius: 10px;
+    transition: .2s;
+  }
+
+  .bottom-nav button:active {
+    background: rgba(239, 68, 68, 0.1);
+  }
+
+  .bottom-nav button i {
+    font-size: 20px;
+  }
+}

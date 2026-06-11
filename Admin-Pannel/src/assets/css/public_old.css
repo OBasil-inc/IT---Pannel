@@ -1,0 +1,390 @@
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+.content{
+    margin-left: 250px; /* samakan dengan lebar sidebar */
+    padding: 20px;
+}
+
+/* =========================
+   CARD UMUM
+========================= */
+
+.card {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 6px 18px rgba(0,0,0,0.08);
+
+    margin-bottom: 25px;
+
+}
+
+/* TITLE DALAM CARD */
+
+.card h2,
+.card h3 {
+
+    margin-bottom: 20px;
+
+}
+
+.card_pb {
+
+    background: white;
+
+    padding: 25px;
+    width: 100%;
+    max-width: 1100px;
+    border-radius: 14px;
+
+    box-shadow:
+        0 6px 18px rgba(0,0,0,0.08);
+
+    margin-bottom: 25px;
+
+}
+
+/* =========================
+   FORM STYLE
+========================= */
+
+.form-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+    margin-bottom: 18px;
+
+}
+
+/* LABEL */
+
+.form-group label {
+
+    font-weight: 600;
+
+    margin-bottom: 6px;
+
+}
+
+/* INPUT */
+
+.form-group input,
+.form-group textarea {
+
+    padding: 12px;
+
+    border-radius: 8px;
+
+    border: 1px solid #ccc;
+
+    font-size: 14px;
+
+    transition: 0.2s;
+
+}
+
+/* FOCUS */
+
+.form-group input:focus,
+.form-group textarea:focus {
+
+    border-color: #3498db;
+
+    outline: none;
+
+}
+
+/* TEXTAREA */
+
+textarea {
+
+    min-height: 110px;
+
+}
+
+/* =========================
+   FORM FOOTER
+========================= */
+
+.form-footer {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-top: 15px;
+
+}
+
+/* FILE */
+
+input[type="file"] {
+
+    font-size: 14px;
+
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+
+    background: #e74c3c;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 18px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: 0.25s;
+
+}
+
+button:hover {
+
+    background: #c0392b;
+
+}
+
+/* =========================
+   PREVIEW IMAGE
+========================= */
+
+#preview {
+
+    max-width: 250px;
+
+    border-radius: 10px;
+
+    display: none;
+
+    margin-top: 15px;
+
+}
+
+/* =========================
+   MAIN CARD (HALAMAN INFO)
+========================= */
+
+.main-card {
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    box-shadow:
+        0 6px 18px rgba(0,0,0,0.08);
+
+}
+
+/* TITLE */
+
+.title {
+
+    text-align: center;
+
+    margin-bottom: 10px;
+
+}
+
+/* SUBTITLE */
+
+.subtitle {
+
+    margin-bottom: 25px;
+
+    font-size: 15px;
+
+    color: #555;
+
+}
+
+/* =========================
+   GRID 2 CARD
+========================= */
+
+.card-grid {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+
+}
+
+/* CARD KECIL */
+
+.info-card {
+
+    border: 2px solid #ddd;
+
+    border-radius: 16px;
+
+    padding: 20px;
+
+    min-height: 260px;
+
+    transition: 0.25s;
+
+}
+
+/* HOVER */
+
+.info-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,0.1);
+
+}
+
+/* TEXT */
+
+.info-card p {
+
+    line-height: 1.6;
+
+    font-size: 14px;
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .card-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .form-footer {
+
+        flex-direction: column;
+
+        gap: 10px;
+
+        align-items: stretch;
+
+    }
+
+}
+/* GRID LAYOUT */
+.daily-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* CARD */
+.daily-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* TABLE */
+.daily-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.daily-table th,
+.daily-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    font-size: 14px;
+    text-align: left;
+}
+
+.daily-table th {
+    background: #f4f6f9;
+}
+
+/* BUTTON */
+.daily-save {
+    margin-top: 15px;
+    padding: 8px 12px;
+    border: none;
+    background: #2f80ed;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.daily-save:hover {
+    background: #1366d6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .daily-grid {
+        grid-template-columns: 1fr;
+    }
+    .check-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .radio-group {
+        width: 100%;
+        justify-content: flex-start;
+    }
+}
+
+
+/* ITEM */
+.check-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* TEXT */
+.check-item span {
+    font-size: 14px;
+    flex: 1;
+}
+
+/* RADIO */
+.radio-group {
+    display: flex;
+    gap: 10px;
+    font-size: 13px;
+}
+
+
+

@@ -1,0 +1,70 @@
+:root {
+  /* DARK THEME */
+  --bg: #0b0f1a;
+  --panel: #111827;
+  --card: #111827;
+  --border: #1e293b;
+  --accent: #00c896;
+  --blue: #3b82f6;
+  --warn: #f59e0b;
+  --danger: #ef4444;
+  --danger-light: rgba(239,68,68,0.15);
+  --text: #e2e8f0;
+  --muted: #64748b;
+  --r: 18px;
+  --radius: 18px;
+  --radius-sm: 8px;
+  --shadow: 0 10px 30px rgba(0,0,0,.35);
+  --mono: 'JetBrains Mono', monospace;
+  --sans: 'IBM Plex Sans', sans-serif;
+
+  /* WEEKLY / MONTHLY (untuk list_wm & weekly pages) */
+  --primary: #1a56db;
+  --primary-light: #ebf0ff;
+  --primary-dark: #1041a3;
+  --weekly-bg: rgba(29,78,216,0.15);
+  --weekly-border: rgba(59,130,246,0.3);
+  --weekly-accent: #3b82f6;
+  --weekly-text: #93c5fd;
+  --monthly-bg: rgba(124,58,237,0.15);
+  --monthly-border: rgba(167,139,250,0.3);
+  --monthly-accent: #7c3aed;
+  --monthly-text: #c4b5fd;
+  --success: #059669;
+  --success-light: rgba(5,150,105,0.15);
+  --neutral: #64748b;
+  --neutral-light: #1e293b;
+  --white: #111827;
+  --text-muted: #64748b;
+  --shadow-hover: 0 4px 8px rgba(0,0,0,0.2), 0 8px 24px rgba(0,0,0,0.3);
+}
+
+/* RESET */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Last update tampil di layar besar saja */
+@media (min-width: 601px) {
+  .last-update {
+    display: inline !important;
+  }
+}
+
+/* Settings panel full width di HP */
+@media (max-width: 400px) {
+  .settings-panel {
+    width: calc(100vw - 36px) !important;
+    right: -10px !important;
+  }
+}

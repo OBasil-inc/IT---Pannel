@@ -1,0 +1,130 @@
+/* Reset dasar */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+
+
+/* =========================
+   CONTENT (INI YANG PENTING)
+========================= */
+
+.content {
+
+    margin-left: 250px;   /* WAJIB sama dengan width sidebar */
+
+    padding: 20px;
+
+    min-height: 100vh;
+
+    box-sizing: border-box;
+}
+
+/* =========================
+   CARD GRID
+========================= */
+
+.card {
+    background: white;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    font-size: 14px;
+
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   TABLE
+========================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: #2f3640;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* =========================
+   STATUS BADGE
+========================= */
+
+.status-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.badge-online {
+    background: #d4edda;
+    color: #155724;
+}
+
+.badge-offline {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+    padding: 6px 12px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #e74c3c;
+    color: white;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background: #c0392b;
+}
+
+/* =========================
+   CHART CARD
+========================= */
+
+.chart-card {
+    background: white;
+
+    padding: 20px;
+    margin-top: 20px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+
+ 
+
+   
